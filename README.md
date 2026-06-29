@@ -31,4 +31,3 @@ Nel team mi sono occupato principalmente della parte di progettazione e della ge
 ## Come provarlo
 1. Scarica la cartella del progetto (o clona il repository).
 2. Apri il progetto tramite Unity Hub.
-3. Vai nella cartella delle scene (`Assets/Scenes`), apri la scena del Menu (o del primo livello) e premi Play.
